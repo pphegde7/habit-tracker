@@ -1,0 +1,11 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Habit Tracker",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Habit Tracker",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
